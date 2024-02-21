@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ### Summary:
 
 **We do not gather any information from you. This app need a private server from you and we do not provide any server.**
